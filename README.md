@@ -1,22 +1,19 @@
-# StayHealthy
+# Medical Appointment Booking
 
-StayHealthy is a healthcare and doctor appointment web application built with React. It allows users to register and log in, browse and search for doctors, book or cancel appointments, manage their profile, and submit reviews.
+Medical Appointment Booking (StayHealthy) is a web application built with React that allows patients to register, log in, search for doctors by specialty, book or cancel medical appointments, view notifications, update their profile, and submit reviews.
+
+## Project Name
+Medical Appointment Booking
 
 ## Features
-
-- **User Authentication:** Sign up and log in with email and password, plus logout support in the navigation bar.
-- **Doctor Search & Booking:** Search doctors by specialty or name, book appointments with available dates and times, and cancel existing appointments.
-- **Notifications & Profile:** Application-wide notifications and a user profile card with edit capabilities.
-- **Reviews:** Submit feedback and reviews after appointments.
-
-## Prerequisites
-
-- **Node.js** (v16 or higher recommended) and **npm**
-- **Git**
+- User registration and login authentication
+- Doctor search by specialty and appointment booking/cancellation
+- Application-wide notifications and user profile management
+- Appointment review submission
 
 ## Setup Instructions
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/nordiyanaabdullah86-byte/](https://github.com/nordiyanaabdullah86-byte/)<your-stayhealthy-repo-name>.git
-   cd <your-stayhealthy-repo-name>
+   git clone [https://github.com/nordiyanaabdullah86-byte/grihf-frontend_capstone_starter_code.git](https://github.com/nordiyanaabdullah86-byte/grihf-frontend_capstone_starter_code.git)
+   cd grihf-frontend_capstone_starter_code
